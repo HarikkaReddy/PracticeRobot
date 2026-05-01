@@ -1,0 +1,30 @@
+# Robot Framework outputs
+output/
+report.html
+log.html
+output.xml
+
+# Allure reports
+allure-report/
+allure-results/
+
+# Logs
+*.log
+
+# Screenshots
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+tests/oracleJdk-26/
+allure-report/

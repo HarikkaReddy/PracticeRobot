@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-05-01T20:09:42.382903" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Tasks\PracticeRobot\tests">
+<suite id="s1-s1" name="VideoDrag" source="C:\Tasks\PracticeRobot\tests\VideoDrag.robot">
+<kw name="Open the Browser with URL" owner="VideoKeywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:09:45.368552" level="INFO">Opening browser 'chrome' to base url 'https://www.youtube.com/watch?v=4_m3HsaNwOE&amp;list=PLhW3qG5bs-L9sJKoT1LC5grGT77sfW0Z8'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T20:09:45.367615" elapsed="10.444551"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-01T20:09:55.812942" elapsed="0.580692"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Video_Path}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-01T20:09:56.394044" elapsed="0.582747"/>
+</kw>
+<status status="PASS" start="2026-05-01T20:09:45.361108" elapsed="11.616010"/>
+</kw>
+<test id="s1-s1-t1" name="Verify that the user can drag and drop element by offset" line="16">
+<kw name="Verify element Text before drag" owner="VideoKeywords">
+<kw name="Wait Until Element Contains" owner="SeleniumLibrary">
+<arg>${Videotitle}</arg>
+<arg>Playwright Beginner Tutorial 1 | What is Playwright</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<status status="PASS" start="2026-05-01T20:09:56.979706" elapsed="0.565656"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:09:57.762480" level="INFO">${text} = </msg>
+<var>${text}</var>
+<arg>${Video_Path}</arg>
+<arg>title</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-05-01T20:09:57.545968" elapsed="0.216650"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text before drag: ${text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-01T20:09:57.762995" elapsed="0.001231"/>
+</kw>
+<status status="PASS" start="2026-05-01T20:09:56.978984" elapsed="0.785500"/>
+</kw>
+<kw name="Drag the element and drop by offset" owner="VideoKeywords">
+<kw name="Drag And Drop By Offset" owner="SeleniumLibrary">
+<arg>${Video_Path}</arg>
+<arg>-200</arg>
+<arg>0</arg>
+<doc>Drags the element identified with ``locator`` by ``xoffset/yoffset``.</doc>
+<status status="PASS" start="2026-05-01T20:09:57.765771" elapsed="0.870804"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-01T20:10:00.638202" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-01T20:09:58.636979" elapsed="2.001472"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:01.090302" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Video_-200.png"&gt;&lt;img src="Video_-200.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${OUTPUT_DIR}${/}Video_-200.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-01T20:10:00.638890" elapsed="0.451674"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>OutputDirectory: ${OUTPUT_DIR}${/}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-01T20:10:01.090967" elapsed="0.001216"/>
+</kw>
+<kw name="Drag And Drop By Offset" owner="SeleniumLibrary">
+<arg>${Video_Path}</arg>
+<arg>-100</arg>
+<arg>0</arg>
+<doc>Drags the element identified with ``locator`` by ``xoffset/yoffset``.</doc>
+<status status="PASS" start="2026-05-01T20:10:01.092628" elapsed="0.685160"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-01T20:10:03.782562" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-01T20:10:01.778597" elapsed="2.004615"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:04.220017" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Video_-100.png"&gt;&lt;img src="Video_-100.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${OUTPUT_DIR}${/}Video_-100.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-01T20:10:03.783875" elapsed="0.436681"/>
+</kw>
+<kw name="Drag And Drop By Offset" owner="SeleniumLibrary">
+<arg>${Video_Path}</arg>
+<arg>50</arg>
+<arg>0</arg>
+<doc>Drags the element identified with ``locator`` by ``xoffset/yoffset``.</doc>
+<status status="PASS" start="2026-05-01T20:10:04.225415" elapsed="0.849717"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-01T20:10:07.079977" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-01T20:10:05.076210" elapsed="2.004050"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:07.437447" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Video_-50.png"&gt;&lt;img src="Video_-50.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${OUTPUT_DIR}${/}Video_-50.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-01T20:10:07.080939" elapsed="0.356772"/>
+</kw>
+<kw name="Drag And Drop By Offset" owner="SeleniumLibrary">
+<arg>${Video_Path}</arg>
+<arg>100</arg>
+<arg>0</arg>
+<doc>Drags the element identified with ``locator`` by ``xoffset/yoffset``.</doc>
+<status status="PASS" start="2026-05-01T20:10:07.438173" elapsed="0.770916"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:08.643109" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Video_100.png"&gt;&lt;img src="Video_100.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${OUTPUT_DIR}${/}Video_100.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-01T20:10:08.209635" elapsed="0.433736"/>
+</kw>
+<status status="PASS" start="2026-05-01T20:09:57.765141" elapsed="10.878506"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-01T20:10:10.646347" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-01T20:10:08.644013" elapsed="2.002800"/>
+</kw>
+<kw name="Drag Slider To Minutes" owner="VideoKeywords">
+<kw name="Get Element Size" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:10.962703" level="INFO">${size} = (958, 6)</msg>
+<var>${size}</var>
+<arg>${VIDEO_SLIDER}</arg>
+<doc>Returns width and height of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T20:10:10.650057" elapsed="0.312772"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-01T20:10:10.964345" level="INFO">${width} = 958</msg>
+<var>${width}</var>
+<arg>${size}[0]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-01T20:10:10.963246" elapsed="0.001199"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Width: ${width}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-01T20:10:10.964869" elapsed="0.007688"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-05-01T20:10:10.979513" level="INFO">${offset} = 147.3846153846154</msg>
+<var>${offset}</var>
+<arg>(${target_minutes} / ${total_minutes}) * ${width}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-05-01T20:10:10.973017" elapsed="0.006609"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Float Offset: ${offset}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-01T20:10:10.980433" elapsed="0.003482"/>
+</kw>
+<kw name="Convert To Integer" owner="BuiltIn">
+<msg time="2026-05-01T20:10:10.985932" level="INFO">${offset} = 147</msg>
+<var>${offset}</var>
+<arg>${offset}</arg>
+<doc>Converts the given item to an integer number.</doc>
+<status status="PASS" start="2026-05-01T20:10:10.984493" elapsed="0.005613"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Integer Offset: ${offset}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-01T20:10:10.990555" elapsed="0.001350"/>
+</kw>
+<kw name="Drag And Drop By Offset" owner="SeleniumLibrary">
+<arg>${VIDEO_SLIDER}</arg>
+<arg>${offset}</arg>
+<arg>0</arg>
+<doc>Drags the element identified with ``locator`` by ``xoffset/yoffset``.</doc>
+<status status="PASS" start="2026-05-01T20:10:10.995288" elapsed="0.842061"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:12.316581" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Dragger_Slider.png"&gt;&lt;img src="Dragger_Slider.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${OUTPUT_DIR}${/}Dragger_Slider.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-01T20:10:11.837938" elapsed="0.478903"/>
+</kw>
+<arg>2</arg>
+<arg>13</arg>
+<status status="PASS" start="2026-05-01T20:10:10.649059" elapsed="1.668058"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-01T20:10:14.323400" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-01T20:10:12.317497" elapsed="2.006189"/>
+</kw>
+<kw name="Drag Slider To Minutes" owner="VideoKeywords">
+<kw name="Get Element Size" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:14.509150" level="INFO">${size} = (958, 6)</msg>
+<var>${size}</var>
+<arg>${VIDEO_SLIDER}</arg>
+<doc>Returns width and height of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T20:10:14.330162" elapsed="0.179143"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-01T20:10:14.510735" level="INFO">${width} = 958</msg>
+<var>${width}</var>
+<arg>${size}[0]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-01T20:10:14.509739" elapsed="0.001089"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Width: ${width}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-01T20:10:14.511742" elapsed="0.001043"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-05-01T20:10:14.514482" level="INFO">${offset} = 368.4615384615385</msg>
+<var>${offset}</var>
+<arg>(${target_minutes} / ${total_minutes}) * ${width}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-05-01T20:10:14.513217" elapsed="0.001368"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Float Offset: ${offset}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-01T20:10:14.515333" elapsed="0.001009"/>
+</kw>
+<kw name="Convert To Integer" owner="BuiltIn">
+<msg time="2026-05-01T20:10:14.517699" level="INFO">${offset} = 368</msg>
+<var>${offset}</var>
+<arg>${offset}</arg>
+<doc>Converts the given item to an integer number.</doc>
+<status status="PASS" start="2026-05-01T20:10:14.516747" elapsed="0.001043"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Integer Offset: ${offset}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-01T20:10:14.518145" elapsed="0.000819"/>
+</kw>
+<kw name="Drag And Drop By Offset" owner="SeleniumLibrary">
+<arg>${VIDEO_SLIDER}</arg>
+<arg>${offset}</arg>
+<arg>0</arg>
+<doc>Drags the element identified with ``locator`` by ``xoffset/yoffset``.</doc>
+<status status="PASS" start="2026-05-01T20:10:14.519331" elapsed="0.764755"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:15.696103" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Dragger_Slider.png"&gt;&lt;img src="Dragger_Slider.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${OUTPUT_DIR}${/}Dragger_Slider.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-01T20:10:15.284970" elapsed="0.411442"/>
+</kw>
+<arg>5</arg>
+<arg>13</arg>
+<status status="PASS" start="2026-05-01T20:10:14.324690" elapsed="1.372045"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-01T20:10:17.699941" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-01T20:10:15.697626" elapsed="2.002583"/>
+</kw>
+<kw name="Load And Play Youtube Video" owner="VideoKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${VIDEO_TITLE2}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-01T20:10:17.701565" elapsed="0.085202"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${VIDEO_SLIDER}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-01T20:10:17.787283" elapsed="0.124455"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:10:17.912895" level="INFO">Clicking element 'xpath=//button[@aria-label='Play']'.</msg>
+<msg time="2026-05-01T20:10:18.361399" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-01T20:10:18.361918" level="FAIL">ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=147.0.7727.116); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff75baea8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff75baea950+14eb0]
+	chromedriver!(No symbol) [0x7ff75b85d4d6]
+	chromedriver!(No symbol) [0x7ff75b8b82a4]
+	chromedriver!(No symbol) [0x7ff75b8ab1c6]
+	chromedriver!(No symbol) [0x7ff75b8e002a]
+	chromedriver!(No symbol) [0x7ff75b8aaa46]
+	chromedriver!(No symbol) [0x7ff75b90483b]
+	chromedriver!(No symbol) [0x7ff75b8a90e8]
+	chromedriver!(No symbol) [0x7ff75b8a9fc3]
+	chromedriver!GetHandleVerifier [0x7ff75be00149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff75bdfa715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff75be1c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff75bb07cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff75bb1087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff75baf40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff75baf4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff75bad8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffaa69ae8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffaa7468d9c+2c]
+</msg>
+<arg>${PLAY_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-05-01T20:10:17.912251" elapsed="0.485087">ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=147.0.7727.116); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff75baea8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff75baea950+14eb0]
+	chromedriver!(No symbol) [0x7ff75b85d4d6]
+	chromedriver!(No symbol) [0x7ff75b8b82a4]
+	chromedriver!(No symbol) [0x7ff75b8ab1c6]
+	chromedriver!(No symbol) [0x7ff75b8e002a]
+	chromedriver!(No symbol) [0x7ff75b8aaa46]
+	chromedriver!(No symbol) [0x7ff75b90483b]
+	chromedriver!(No symbol) [0x7ff75b8a90e8]
+	chromedriver!(No symbol) [0x7ff75b8a9fc3]
+	chromedriver!GetHandleVerifier [0x7ff75be00149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff75bdfa715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff75be1c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff75bb07cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff75bb1087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff75baf40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff75baf4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff75bad8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffaa69ae8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffaa7468d9c+2c]
+</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-05-01T20:10:18.398158" elapsed="0.000160"/>
+</kw>
+<status status="FAIL" start="2026-05-01T20:10:17.700805" elapsed="0.700530">ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=147.0.7727.116); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff75baea8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff75baea950+14eb0]
+	chromedriver!(No symbol) [0x7ff75b85d4d6]
+	chromedriver!(No symbol) [0x7ff75b8b82a4]
+	chromedriver!(No symbol) [0x7ff75b8ab1c6]
+	chromedriver!(No symbol) [0x7ff75b8e002a]
+	chromedriver!(No symbol) [0x7ff75b8aaa46]
+	chromedriver!(No symbol) [0x7ff75b90483b]
+	chromedriver!(No symbol) [0x7ff75b8a90e8]
+	chromedriver!(No symbol) [0x7ff75b8a9fc3]
+	chromedriver!GetHandleVerifier [0x7ff75be00149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff75bdfa715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff75be1c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff75bb07cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff75bb1087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff75baf40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff75baf4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff75bad8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffaa69ae8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffaa7468d9c+2c]
+</status>
+</kw>
+<doc>This test case verifies that a user can drag and drop an element by offset</doc>
+<tag>smoke</tag>
+<tag>youtube</tag>
+<status status="FAIL" start="2026-05-01T20:09:56.977365" elapsed="21.426358">ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=147.0.7727.116); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff75baea8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff75baea950+14eb0]
+	chromedriver!(No symbol) [0x7ff75b85d4d6]
+	chromedriver!(No symbol) [0x7ff75b8b82a4]
+	chromedriver!(No symbol) [0x7ff75b8ab1c6]
+	chromedriver!(No symbol) [0x7ff75b8e002a]
+	chromedriver!(No symbol) [0x7ff75b8aaa46]
+	chromedriver!(No symbol) [0x7ff75b90483b]
+	chromedriver!(No symbol) [0x7ff75b8a90e8]
+	chromedriver!(No symbol) [0x7ff75b8a9fc3]
+	chromedriver!GetHandleVerifier [0x7ff75be00149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff75bdfa715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff75be1c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff75bb07cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff75bb1087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff75baf40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff75baf4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff75bad8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffaa69ae8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffaa7468d9c+2c]
+</status>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T20:10:18.413683" elapsed="7.393613"/>
+</kw>
+<status status="FAIL" start="2026-05-01T20:09:42.815514" elapsed="42.991995"/>
+</suite>
+<status status="FAIL" start="2026-05-01T20:09:42.387887" elapsed="43.421015"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">smoke</stat>
+<stat pass="0" fail="1" skip="0">youtube</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="1" skip="0">Tests</stat>
+<stat name="VideoDrag" id="s1-s1" pass="0" fail="1" skip="0">Tests.VideoDrag</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

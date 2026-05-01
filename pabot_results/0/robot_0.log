@@ -1,0 +1,45 @@
+2026-05-01 20:09:42.780232 ==============================================================================
+2026-05-01 20:09:42.814707 Tests
+2026-05-01 20:09:42.815249 ==============================================================================
+2026-05-01 20:09:45.336640 Tests.VideoDrag
+2026-05-01 20:09:45.359434 ==============================================================================
+2026-05-01 20:09:57.671288 Verify that the user can drag and drop element by offset :: This t... Text before drag:
+2026-05-01 20:10:01.041929 OutputDirectory: C:\Tasks\PracticeRobot\pabot_results\0\
+2026-05-01 20:10:10.935724 Width: 958
+2026-05-01 20:10:10.972760 Float Offset: 147.3846153846154
+2026-05-01 20:10:10.981590 Integer Offset: 147
+2026-05-01 20:10:14.468394 Width: 958
+2026-05-01 20:10:14.513064 Float Offset: 368.4615384615385
+2026-05-01 20:10:14.516584 Integer Offset: 368
+2026-05-01 20:10:18.397269 | FAIL |
+2026-05-01 20:10:18.404440 ElementNotInteractableException: Message: element not interactable
+2026-05-01 20:10:18.408280   (Session info: chrome=147.0.7727.116); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+2026-05-01 20:10:18.408381 Stacktrace:
+2026-05-01 20:10:18.408438 	chromedriver!GetHandleVerifier [0x7ff75baea8e5+14e45]
+2026-05-01 20:10:18.408485 	chromedriver!GetHandleVerifier [0x7ff75baea950+14eb0]
+2026-05-01 20:10:18.408529 	chromedriver!(No symbol) [0x7ff75b85d4d6]
+2026-05-01 20:10:18.408571 	chromedriver!(No symbol) [0x7ff75b8b82a4]
+2026-05-01 20:10:18.408615 	chromedriver!(No symbol) [0x7ff75b8ab1c6]
+2026-05-01 20:10:18.408696 	chromedriver!(No symbol) [0x7ff75b8e002a]
+2026-05-01 20:10:18.408742 	chromedriver!(No symbol) [0x7ff75b8aaa46]
+2026-05-01 20:10:18.408786 	chromedriver!(No symbol) [0x7ff75b90483b]
+2026-05-01 20:10:18.408831 	chromedriver!(No symbol) [0x7ff75b8a90e8]
+2026-05-01 20:10:18.408874 	chromedriver!(No symbol) [0x7ff75b8a9fc3]
+2026-05-01 20:10:18.408918 	chromedriver!GetHandleVerifier [0x7ff75be00149+32a6a9]
+2026-05-01 20:10:18.408964 	chromedriver!GetHandleVerifier [0x7ff75bdfa715+324c75]
+2026-05-01 20:10:18.409146 	chromedriver!GetHandleVerifier [0x7ff75be1c012+346572]
+2026-05-01 20:10:18.412442 	chromedriver!GetHandleVerifier [0x7ff75bb07cb5+32215]
+2026-05-01 20:10:18.412617 	chromedriver!GetHandleVerifier [0x7ff75bb1087c+3addc]
+2026-05-01 20:10:18.412679 	chromedriver!GetHandleVerifier [0x7ff75baf40e4+1e644]
+2026-05-01 20:10:18.412815 	chromedriver!GetHandleVerifier [0x7ff75baf4296+1e7f6]
+2026-05-01 20:10:18.412865 	chromedriver!GetHandleVerifier [0x7ff75bad8737+2c97]
+2026-05-01 20:10:18.412908 	KERNEL32!BaseThreadInitThunk [0x7ffaa69ae8d7+17]
+2026-05-01 20:10:18.412951 	ntdll!RtlUserThreadStart [0x7ffaa7468d9c+2c]
+2026-05-01 20:10:18.412993 ------------------------------------------------------------------------------
+2026-05-01 20:10:25.795336 Tests.VideoDrag                                                       | FAIL |
+2026-05-01 20:10:25.810853 1 test, 0 passed, 1 failed
+2026-05-01 20:10:25.810905 ==============================================================================
+2026-05-01 20:10:25.810939 Tests                                                                 | FAIL |
+2026-05-01 20:10:25.810998 1 test, 0 passed, 1 failed
+2026-05-01 20:10:25.811083 ==============================================================================
+2026-05-01 20:10:25.811131 Output:  C:\Tasks\PracticeRobot\pabot_results\0\output.xml

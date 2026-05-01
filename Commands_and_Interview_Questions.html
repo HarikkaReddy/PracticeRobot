@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PracticeRobot - Commands & Interview Questions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 14px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+            page-break-after: avoid;
+        }
+        h3 {
+            color: #7f8c8d;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            page-break-after: avoid;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #ecf0f1;
+        }
+        .section {
+            page-break-inside: avoid;
+            margin-bottom: 30px;
+        }
+        .code-block {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            border-left: 4px solid #e74c3c;
+        }
+        .command-list {
+            list-style-type: none;
+            margin-left: 0;
+        }
+        .command-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        .command-list li:last-child {
+            border-bottom: none;
+        }
+        .command {
+            background-color: #ecf0f1;
+            padding: 3px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+            color: #c0392b;
+        }
+        .question {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .question-title {
+            font-weight: 600;
+            color: #856404;
+            margin-bottom: 8px;
+        }
+        .answer {
+            background-color: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .answer-title {
+            font-weight: 600;
+            color: #155724;
+            margin-bottom: 8px;
+        }
+        .library-badge {
+            display: inline-block;
+            background-color: #e74c3c;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 3px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+            font-size: 12px;
+        }
+        .category-badge {
+            display: inline-block;
+            background-color: #16a085;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 3px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+            font-size: 12px;
+        }
+        .difficulty {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        .easy {
+            background-color: #28a745;
+            color: white;
+        }
+        .medium {
+            background-color: #ffc107;
+            color: white;
+        }
+        .hard {
+            background-color: #dc3545;
+            color: white;
+        }
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 12px;
+            border-top: 1px solid #ecf0f1;
+            padding-top: 20px;
+        }
+        @media print {
+            body {
+                padding: 0;
+                background-color: white;
+            }
+            .container {
+                box-shadow: none;
+                padding: 0;
+            }
+            h2 {
+                page-break-before: always;
+            }
+            table {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PracticeRobot Automation Framework</h1>
+        <p class="subtitle">Complete Commands Reference, Terminal Commands & Interview Questions Guide</p>
+
+        <!-- PART 1: COMMANDS & KEYWORDS -->
+        <h2>Part 1: Robot Framework Commands & Keywords</h2>
+
+        <!-- SeleniumLibrary Commands -->
+        <div class="section">
+            <h3><span class="library-badge">SeleniumLibrary</span> - Web Automation Commands</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Command</th>
+                        <th>Purpose</th>
+                        <th>Example Usage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="command">Open Browser</span></td>
+                        <td>Launch browser with URL</td>
+                        <td>Open Browser    ${URL}    ${BROWSER}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Close Browser</span></td>
+                        <td>Close browser session</td>
+                        <td>Close Browser</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Maximize Browser Window</span></td>
+                        <td>Maximize browser window</td>
+                        <td>Maximize Browser Window</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Wait Until Element Is Visible</span></td>
+                        <td>Wait for element visibility with timeout</td>
+                        <td>Wait Until Element Is Visible    ${locator}    10s</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Wait Until Element Is Enabled</span></td>
+                        <td>Wait for element to be enabled</td>
+                        <td>Wait Until Element Is Enabled    ${locator}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Wait Until Page Contains Element</span></td>
+                        <td>Wait for element to appear on page</td>
+                        <td>Wait Until Page Contains Element    ${locator}    30s</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Input Text</span></td>
+                        <td>Enter text into input fields</td>
+                        <td>Input Text    ${username_field}    ${username}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Click Button</span></td>
+                        <td>Click button elements</td>
+                        <td>Click Button    ${Login}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Click Element</span></td>
+                        <td>Click any element by locator</td>
+                        <td>Click Element    xpath=//div[@class='option']</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Get Text</span></td>
+                        <td>Extract text from element</td>
+                        <td>${text}=    Get Text    ${popup_element}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Get Element Attribute</span></td>
+                        <td>Get element attribute value</td>
+                        <td>${class}=    Get Element Attribute    ${element}    class</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Get WebElements</span></td>
+                        <td>Get multiple web elements matching locator</td>
+                        <td>${elements}=    Get WebElements    xpath=//div[@role='option']</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Get Element Size</span></td>
+                        <td>Get element width/height dimensions</td>
+                        <td>${size}=    Get Element Size    ${slider}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Element Should Be Visible</span></td>
+                        <td>Assert element visibility</td>
+                        <td>Element Should Be Visible    ${element}    15s</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Element Should Not Be Visible</span></td>
+                        <td>Assert element is not visible</td>
+                        <td>Element Should Not Be Visible    ${element}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Element Text Should Be</span></td>
+                        <td>Assert element contains exact text</td>
+                        <td>Element Text Should Be    ${element}    Success</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Title Should Be</span></td>
+                        <td>Assert page title</td>
+                        <td>Title Should Be    OrangeHRM</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Scroll Element Into View</span></td>
+                        <td>Scroll element into viewport</td>
+                        <td>Scroll Element Into View    ${save_button}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Drag And Drop By Offset</span></td>
+                        <td>Drag element and drop by pixel offset</td>
+                        <td>Drag And Drop By Offset    ${slider}    100    0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Press Keys</span></td>
+                        <td>Simulate keyboard key presses</td>
+                        <td>Press Keys    ${element}    ARROW_RIGHT</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Clear Element Text</span></td>
+                        <td>Clear text from input element</td>
+                        <td>Clear Element Text    ${input_field}</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Capture Page Screenshot</span></td>
+                        <td>Take screenshot and save to file</td>
+                        <td>Capture Page Screenshot    ${OUTPUT_DIR}/screenshot.png</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Go Back</span></td>
+                        <td>Navigate back (browser back button)</td>
+                        <td>Go Back</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Collections & Built-in Commands -->
+        <div class="section">
+            <h3><span class="library-badge">Collections</span> & BuiltIn Commands</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Command</th>
+                        <th>Category</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="command">Create List</span></td>
+                        <td><span class="category-badge">Collections</span></td>
+                        <td>Create empty or populated list</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Append To List</span></td>
+                        <td><span class="category-badge">Collections</span></td>
+                        <td>Add item to list</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Log List</span></td>
+                        <td><span class="category-badge">Collections</span></td>
+                        <td>Log list contents to report</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Set Variable</span></td>
+                        <td><span class="category-badge">BuiltIn</span></td>
+                        <td>Create variable with value</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Log</span></td>
+                        <td><span class="category-badge">BuiltIn</span></td>
+                        <td>Log message to test report</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Log To Console</span></td>
+                        <td><span class="category-badge">BuiltIn</span></td>
+                        <td>Print to console output</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">RETURN</span></td>
+                        <td><span class="category-badge">Control Flow</span></td>
+                        <td>Return value from keyword</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Sleep</span></td>
+                        <td><span class="category-badge">BuiltIn</span></td>
+                        <td>Pause execution (seconds)</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Evaluate</span></td>
+                        <td><span class="category-badge">BuiltIn</span></td>
+                        <td>Evaluate Python expression</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Convert To Integer</span></td>
+                        <td><span class="category-badge">BuiltIn</span></td>
+                        <td>Convert value to integer</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Run Keyword If</span></td>
+                        <td><span class="category-badge">BuiltIn</span></td>
+                        <td>Conditionally execute keyword</td>
+                    </tr>
+                    <tr>
+                        <td><span class="command">Run Process</span></td>
+                        <td><span class="category-badge">Process</span></td>
+                        <td>Execute external command/script</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Custom Keywords Summary -->
+        <div class="section">
+            <h3>Custom Keywords Used in Tests</h3>
+            <h4 style="margin-top: 20px; color: #555;">Authentication & Test Flow Keywords:</h4>
+            <ul class="command-list">
+                <li><span class="command">Open Browser To Application</span> - Opens browser, validates login page, waits for title</li>
+                <li><span class="command">Login To Application</span> - Inputs credentials, clicks login, waits for dashboard</li>
+                <li><span class="command">Add Employee</span> - Creates new employee with details, validates success</li>
+                <li><span class="command">Select Gender Radiobutton</span> - Selects gender option in form</li>
+                <li><span class="command">Get Gender Locator</span> - Dynamically builds gender XPath locator</li>
+                <li><span class="command">Get Gender Class</span> - Retrieves CSS class of gender element</li>
+                <li><span class="command">Initialize Test Data And Open Browser</span> - Reads Excel, sets variables, opens browser</li>
+                <li><span class="command">Login With Multiple Credentials</span> - Tests login with different user data</li>
+                <li><span class="command">Verify Successful Login</span> - Asserts dashboard visibility after login</li>
+                <li><span class="command">Verify Failed Login</span> - Asserts error message on failed login</li>
+            </ul>
+
+            <h4 style="margin-top: 20px; color: #555;">Dropdown & List Keywords:</h4>
+            <ul class="command-list">
+                <li><span class="command">dropdowns and lists</span> - Opens dropdown, selects option</li>
+                <li><span class="command">Get Sub Unit Dropdown Values</span> - Iterates dropdown options, creates list</li>
+            </ul>
+
+            <h4 style="margin-top: 20px; color: #555;">Video Interaction Keywords:</h4>
+            <ul class="command-list">
+                <li><span class="command">Open the Browser with URL</span> - Opens browser with YouTube URL</li>
+                <li><span class="command">Load And Play Youtube Video</span> - Waits for video, clicks play</li>
+                <li><span class="command">Verify element Text before drag</span> - Validates video title</li>
+                <li><span class="command">Drag the element and drop by offset</span> - Drags slider by pixel offset</li>
+                <li><span class="command">Drag Slider To Minutes</span> - Drags slider to specific timestamp</li>
+                <li><span class="command">Verify change in Text</span> - Validates timestamp change</li>
+                <li><span class="command">Fast Forward Video</span> - Simulates keyboard arrow key presses</li>
+            </ul>
+
+            <h4 style="margin-top: 20px; color: #555;">File Handling Keywords:</h4>
+            <ul class="command-list">
+                <li><span class="command">Copy Allure Files</span> - Executes Python script for file copying</li>
+                <li><span class="command">Close Browser And Copy Files</span> - Cleanup and file copying</li>
+            </ul>
+        </div>
+
+        <!-- Control Flow Structures -->
+        <div class="section">
+            <h3>Robot Framework Control Flow & Syntax</h3>
+            
+            <h4>FOR Loop - Iterating Through Elements</h4>
+            <div class="code-block">
+FOR ${element} IN @{elements}
+    ${text}=    Get Text    ${element}
+    Append To List    @{values}    ${text}
+END
+            </div>
+
+            <h4>Conditional Execution - IF/ELSE</h4>
+            <div class="code-block">
+Run Keyword If    '${login_status}' == 'Success'    Verify Successful Login
+    ...    ELSE    Verify Failed Login
+            </div>
+
+            <h4>Variable Types</h4>
+            <div class="code-block">
+${scalar}         Scalar variable (single value)
+@{list}           List variable (multiple values)
+&{dictionary}     Dictionary variable (key-value pairs)
+${OUTPUT_DIR}     Built-in variable for output directory
+            </div>
+
+            <h4>RETURN Statement</h4>
+            <div class="code-block">
+Get Gender Locator
+    [Arguments]    ${gender}
+    ${locator}=    Set Variable    xpath=//label[normalize-space()='${gender}']
+    RETURN    ${locator}
+            </div>
+        </div>
+
+        <!-- PART 2: COMMAND LINE TERMINAL COMMANDS -->
+        <h2>Part 2: Command Line Terminal Commands</h2>
+
+        <!-- Basic Execution Commands -->
+        <div class="section">
+            <h3>Basic Robot Framework Execution Commands</h3>
+            
+            <h4>Run All Tests in Directory</h4>
+            <div class="code-block">
+robot tests/
+robot --outputdir results tests/
+            </div>
+
+            <h4>Run Specific Test File</h4>
+            <div class="code-block">
+robot tests/loginTests.robot
+robot tests/VideoDrag.robot
+robot tests/MultipleCredentials.robot
+            </div>
+
+            <h4>Run Specific Test Case by Name</h4>
+            <div class="code-block">
+robot --test "Login To Application Test" tests/loginTests.robot
+robot --test "Adding Employee" tests/loginTests.robot
+robot --test "Verify that the user can drag and drop element by offset" tests/VideoDrag.robot
+            </div>
+
+            <h4>Run Tests with Specific Tags</h4>
+            <div class="code-block">
+robot --include smoke tests/
+robot --include regression tests/
+robot --include multiuser tests/MultipleCredentials.robot
+robot --exclude SkipThis tests/
+            </div>
+
+            <h4>Specify Output Directory</h4>
+            <div class="code-block">
+robot --outputdir results tests/
+robot -d results -l log.html -r report.html tests/
+            </div>
+
+            <h4>Run with Custom Variables</h4>
+            <div class="code-block">
+robot --variable BROWSER:Chrome tests/
+robot --variable URL:https://staging.example.com tests/
+robot -v USERNAME:admin -v PASSWORD:password123 tests/loginTests.robot
+            </div>
+        </div>
+
+        <!-- Parallel Execution Commands -->
+        <div class="section">
+            <h3><span class="category-badge">PARALLEL EXECUTION</span> - Using Pabot</h3>
+            
+            <h4>Installation</h4>
+            <div class="code-block">
+pip install robotframework-pabot
+pip install robotframework-pabot --upgrade
+            </div>
+
+            <h4>Run Tests in Parallel with 4 Processes</h4>
+            <div class="code-block">
+pabot --processes 4 tests/
+pabot -p 4 -d results tests/
+            </div>
+
+            <h4>Parallel Execution with Custom Options</h4>
+            <div class="code-block">
+pabot --processes 4 --outputdir results --include smoke tests/
+pabot -p 4 -d results -i regression tests/
+            </div>
+
+            <h4>Run Multiple Files in Parallel</h4>
+            <div class="code-block">
+pabot --processes 4 tests/loginTests.robot tests/VideoDrag.robot tests/MultipleCredentials.robot
+            </div>
+
+            <h4>Optimal Process Count</h4>
+            <div class="code-block">
+pabot --processes auto tests/
+# Auto detects CPU cores and runs accordingly
+# Use 4 processes for standard testing
+# Use 2-3 for resource-constrained environments
+            </div>
+
+            <h4>Parallel with Logging</h4>
+            <div class="code-block">
+pabot -p 4 -d results -l parallel_log.html -r parallel_report.html tests/
+            </div>
+        </div>
+
+        <!-- Allure Reporting Commands -->
+        <div class="section">
+            <h3><span class="library-badge">ALLURE REPORTING</span> - Generate Test Reports</h3>
+            
+            <h4>Installation</h4>
+            <div class="code-block">
+pip install allure-robotframework
+# Download Allure command-line tool from:
+# https://github.com/allure-framework/allure2/releases
+            </div>
+
+            <h4>Run Tests with Allure Listener</h4>
+            <div class="code-block">
+robot --listener allure_robotframework tests/
+robot --listener allure_robotframework -d allure-results tests/loginTests.robot
+            </div>
+
+            <h4>Generate Allure Report</h4>
+            <div class="code-block">
+allure generate allure-results --clean -o allure-report
+# Generates HTML report from test results
+            </div>
+
+            <h4>Serve Allure Report (Live Server)</h4>
+            <div class="code-block">
+allure serve allure-results
+# Opens interactive report in browser on http://localhost:4040
+# Real-time updates as new tests run
+            </div>
+
+            <h4>Complete Allure Workflow</h4>
+            <div class="code-block">
+# Step 1: Run tests with Allure listener
+robot --listener allure_robotframework -d allure-results tests/
+
+# Step 2: Generate report
+allure generate allure-results --clean -o allure-report
+
+# Step 3: Serve report
+allure serve allure-results
+            </div>
+
+            <h4>Parallel Execution with Allure</h4>
+            <div class="code-block">
+pabot --processes 4 --listener allure_robotframework tests/
+allure generate allure-results --clean -o allure-report
+allure serve allure-results
+            </div>
+
+            <h4>Allure Report Features</h4>
+            <div class="code-block">
+- Test execution timeline
+- Trend analysis (pass/fail history)
+- Flaky test detection
+- Test categorization and filtering
+- Screenshots and logs integration
+- Environment information
+- Test artifacts and attachments
+            </div>
+        </div>
+
+        <!-- Retry and Failure Handling Commands -->
+        <div class="section">
+            <h3><span class="library-badge">RETRY & FAILURE HANDLING</span> - Retest Failed Tests</h3>
+            
+            <h4>Run Tests Multiple Times</h4>
+            <div class="code-block">
+robot --runonfailure "Open Browser" tests/
+# Executes keyword if test fails
+            </div>
+
+            <h4>Retest Failed Tests Using Robot Output</h4>
+            <div class="code-block">
+# First run
+robot -d results tests/
+
+# Retest only failed tests from previous run
+robot --rerunfailed results/output.xml tests/
+robot --rerunfailed results/output.xml -d results2 tests/
+            </div>
+
+            <h4>Retest with Fresh Browser Session</h4>
+            <div class="code-block">
+# Retest failed tests with new output directory
+robot --rerunfailed results/output.xml -d results_rerun -v RETRY:true tests/
+            </div>
+
+            <h4>Retry Using Pabot (Parallel Retry)</h4>
+            <div class="code-block">
+# Step 1: Run tests in parallel
+pabot --processes 4 -d results tests/
+
+# Step 2: Retry failed tests
+pabot --rerunfailed results/output.xml -d results_retry tests/
+            </div>
+
+            <h4>Combine Results from Multiple Runs</h4>
+            <div class="code-block">
+robot --rerunfailed results/output.xml -d results_rerun tests/
+
+# Merge original and rerun results
+rebot --merge results/output.xml results_rerun/output.xml
+# Creates combined report
+            </div>
+
+            <h4>Flaky Test Detection and Retry Strategy</h4>
+            <div class="code-block">
+# Run test 3 times, pass if any succeeds
+robot --test "Flaky Test Case" tests/ && robot --test "Flaky Test Case" tests/ && robot --test "Flaky Test Case" tests/
+
+# Or use script for automated retry:
+for i in {1..3}; do
+    robot --test "Test Name" -d "results_run_$i" tests/
+done
+            </div>
+
+            <h4>Using Retry Library (Advanced)</h4>
+            <div class="code-block">
+# Robot Framework Retry Library
+pip install robotframework-retry
+
+# In test file:
+Library    robot.libraries.Retry
+
+# Retry keyword usage:
+Retry Keyword    3 times    Login To Application
+# Retries keyword up to 3 times until success
+            </div>
+
+            <h4>Failure Screenshots and Logs</h4>
+            <div class="code-block">
+# Run with failure tracking
+robot --outputdir results --log log.html --report report.html tests/
+
+# Enable debug log for detailed execution trace
+robot --loglevel DEBUG -d results tests/
+
+# Capture on failure (in Keywords)
+Run Keyword And Continue On Failure    Click Button    ${element}
+Capture Page Screenshot    failure_screenshot.png
+            </div>
+
+            <h4>CI/CD Retry Strategy</h4>
+            <div class="code-block">
+#!/bin/bash
+# Shell script for CI/CD with retry
+
+MAX_RETRIES=3
+CURRENT_RUN=1
+
+while [ $CURRENT_RUN -le $MAX_RETRIES ]; do
+    echo "Test run: $CURRENT_RUN of $MAX_RETRIES"
+    
+    if [ $CURRENT_RUN -eq 1 ]; then
+        robot -d results tests/
+    else
+        robot --rerunfailed results/output.xml -d results tests/
+    fi
+    
+    if [ $? -eq 0 ]; then
+        echo "All tests passed!"
+        exit 0
+    fi
+    
+    CURRENT_RUN=$((CURRENT_RUN + 1))
+done
+
+echo "Tests failed after $MAX_RETRIES attempts"
+exit 1
+            </div>
+
+            <h4>Common Retry Patterns</h4>
+            <div class="code-block">
+# Pattern 1: Simple Rerun Failed
+robot -d results tests/
+robot --rerunfailed results/output.xml -d results tests/
+
+# Pattern 2: Parallel Run + Retry
+pabot -p 4 -d results tests/
+pabot --rerunfailed results/output.xml -p 2 -d results_retry tests/
+
+# Pattern 3: With Allure
+robot --listener allure_robotframework -d allure-results tests/
+robot --listener allure_robotframework --rerunfailed allure-results/output.xml -d allure-results tests/
+allure serve allure-results
+
+# Pattern 4: Full CI/CD Pipeline
+robot --listener allure_robotframework -d results -i smoke tests/
+if [ $? -ne 0 ]; then
+    robot --listener allure_robotframework --rerunfailed results/output.xml -d results tests/
+fi
+allure generate results --clean -o allure-report
+            </div>
+        </div>
+
+        <!-- Advanced Commands -->
+        <div class="section">
+            <h3>Advanced Command Combinations</h3>
+
+            <h4>Complete Test Workflow (Development)</h4>
+            <div class="code-block">
+# Clean previous results
+rm -rf results/
+
+# Run tests with debug logging
+robot -d results --loglevel DEBUG tests/
+
+# View report
+open results/report.html
+            </div>
+
+            <h4>Complete Test Workflow (CI/CD with Retry)</h4>
+            <div class="code-block">
+#!/bin/bash
+echo "Starting automated test execution..."
+
+# Run initial tests with Allure
+robot --listener allure_robotframework -d allure-results -i smoke tests/
+
+# Check if tests failed
+if [ $? -ne 0 ]; then
+    echo "Tests failed, retrying..."
+    robot --listener allure_robotframework --rerunfailed allure-results/output.xml -d allure-results tests/
+fi
+
+# Generate Allure report
+allure generate allure-results --clean -o allure-report
+
+echo "Test execution complete. Report available at: allure-report/index.html"
+            </div>
+
+            <h4>Performance Testing with Parallel Execution</h4>
+            <div class="code-block">
+# Measure test execution time
+time pabot --processes 4 -d results tests/
+
+# Compare serial vs parallel
+time robot -d results_serial tests/  # Serial run
+time pabot -p 4 -d results_parallel tests/  # Parallel run
+            </div>
+
+            <h4>Environment-Specific Execution</h4>
+            <div class="code-block">
+# Development environment
+robot -v ENV:dev -v BROWSER:Chrome tests/
+
+# Staging environment
+robot -v ENV:staging -v BROWSER:Firefox tests/
+
+# Production environment (no screenshots)
+robot -v ENV:prod -v SCREENSHOT:false tests/
+            </div>
+
+            <h4>Conditional Retry Based on Exit Code</h4>
+            <div class="code-block">
+#!/bin/bash
+robot -d results tests/
+EXIT_CODE=$?
+
+# Exit code meanings:
+# 0 = All tests passed
+# 1 = Tests failed
+# 2 = Framework error
+
+if [ $EXIT_CODE -eq 1 ]; then
+    echo "Test failures detected, running retry..."
+    robot --rerunfailed results/output.xml -d results tests/
+    EXIT_CODE=$?
+fi
+
+exit $EXIT_CODE
+            </div>
+        </div>
+
+        <!-- PART 3: INTERVIEW QUESTIONS -->
+        <h2>Part 3: Interview Questions & Sample Answers</h2>
+
+        <!-- Basic Questions -->
+        <div class="section">
+            <h3>Beginner Level Questions <span class="difficulty easy">EASY</span></h3>
+
+            <div class="question">
+                <div class="question-title">Q1: What is Robot Framework and what are its main advantages?</div>
+                <p>Robot Framework is a generic test automation framework written in Python that supports keyword-driven testing, Behavior-Driven Development (BDD), and Robotic Process Automation (RPA).</p>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Key Advantages:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Easy-to-read syntax similar to natural language</li>
+                    <li>Large number of built-in and external libraries (SeleniumLibrary, ExcelLibrary, etc.)</li>
+                    <li>Supports data-driven testing with external data sources</li>
+                    <li>Built-in reporting and logging capabilities</li>
+                    <li>Cross-platform compatibility (Windows, Mac, Linux)</li>
+                    <li>Open-source and extensible with Python</li>
+                    <li>Supports parallel execution with pabot</li>
+                </ul>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q2: What is SeleniumLibrary and why is it used in web automation?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>SeleniumLibrary</strong> is a Robot Framework library that uses Selenium WebDriver underneath to automate web browsers. It provides keywords for:</p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Opening and closing browsers</li>
+                    <li>Interacting with web elements (click, input, select)</li>
+                    <li>Waiting for elements and page conditions</li>
+                    <li>Capturing screenshots for reporting</li>
+                    <li>Getting element attributes and text</li>
+                    <li>Handling alerts and windows</li>
+                    <li>Works with Chrome, Firefox, Safari, Edge, IE</li>
+                </ul>
+                <p><strong>Why used?</strong> It bridges Robot Framework with Selenium WebDriver, allowing test writers to use Robot's simple syntax instead of complex Selenium API.</p>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q3: Explain the difference between ${variable} and @{list} in Robot Framework.</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>${variable}</strong> (Scalar) - Holds a single value</p>
+                <div class="code-block">${username} = admin
+${timeout} = 10s</div>
+
+                <p><strong>@{list}</strong> (List) - Holds multiple values, iterable</p>
+                <div class="code-block">@{employees} = Create List    John    Jane    Bob
+FOR ${name} IN @{employees}
+    Log    ${name}
+END</div>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q4: What does Wait Until Element Is Visible do and why is it important?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Purpose:</strong> This keyword pauses test execution until a specific element becomes visible on the page, with a configurable timeout.</p>
+                <div class="code-block">Wait Until Element Is Visible    xpath=//button[@id='login']    10s</div>
+                <p><strong>Why important:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Handles dynamic page loading without hardcoded Sleep statements</li>
+                    <li>Makes tests more reliable and maintainable</li>
+                    <li>Prevents "Element not found" errors from race conditions</li>
+                    <li>Timeout ensures test doesn't hang indefinitely</li>
+                </ul>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q5: How do you locate elements in SeleniumLibrary? What locator strategies are used?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Common locator strategies:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li><strong>xpath</strong> - xpath=//button[text()='Login']</li>
+                    <li><strong>id</strong> - id=loginBtn</li>
+                    <li><strong>class</strong> - class=submit-button</li>
+                    <li><strong>name</strong> - name=username</li>
+                    <li><strong>css</strong> - css=input.email-field</li>
+                    <li><strong>link text</strong> - link text=Click Here</li>
+                    <li><strong>partial link text</strong> - partial link text=Click</li>
+                </ul>
+                <p><strong>Best Practice:</strong> XPath is most flexible but can be fragile. Use id/class if available, otherwise XPath with minimal attributes.</p>
+            </div>
+        </div>
+
+        <!-- Intermediate Questions -->
+        <div class="section">
+            <h3>Intermediate Level Questions <span class="difficulty medium">MEDIUM</span></h3>
+
+            <div class="question">
+                <div class="question-title">Q6: What is data-driven testing and how is it implemented in the PracticeRobot framework?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Data-driven testing:</strong> Running the same test case multiple times with different input data from external sources.</p>
+                <p><strong>Implementation in MultipleCredentials.robot:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Test data stored in Excel file (demo.xlsx)</li>
+                    <li>ExcelLibrary reads data from spreadsheet</li>
+                    <li>FOR loop iterates through each row of data</li>
+                    <li>Same test logic executes with different credentials</li>
+                </ul>
+                <div class="code-block">FOR ${username}, ${password}, ${expected} IN @{test_data}
+    Login With Multiple Credentials    ${username}    ${password}    ${expected}
+END</div>
+                <p><strong>Benefits:</strong> Reduces code duplication, enables testing multiple scenarios, easier test maintenance</p>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q7: Explain the difference between Suite Setup/Teardown and Test Setup/Teardown.</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Suite Setup/Teardown:</strong> Executed once before/after ALL tests in the suite</p>
+                <div class="code-block">Suite Setup    Initialize Test Data And Open Browser
+Suite Teardown    Close Browser</div>
+                <p><strong>Test Setup/Teardown:</strong> Executed before/after EACH individual test case</p>
+                <div class="code-block">Test Setup    Open Browser To Application
+Test Teardown    Close Browser</div>
+                <p><strong>When to use:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Suite Setup/Teardown: One-time initialization (DB connection, load test data)</li>
+                    <li>Test Setup/Teardown: Per-test cleanup (browser restart, state reset)</li>
+                </ul>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q8: How does Drag And Drop By Offset work in the VideoDrag test case?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Syntax:</strong> Drag And Drop By Offset    ${element}    ${xOffset}    ${yOffset}</p>
+                <div class="code-block">Drag And Drop By Offset    ${slider}    100    0
+# Drags slider element 100 pixels to the right</div>
+                <p><strong>In VideoDrag.robot test:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Static offsets test: Drags by fixed pixels (-200, -100, +50, +100)</li>
+                    <li>Dynamic offsets test: Calculates offset based on target time</li>
+                    <li>Slider width retrieved using Get Element Size</li>
+                    <li>Offset calculated: (target_minutes / total_minutes) * slider_width</li>
+                </ul>
+                <p><strong>Process:</strong> Moves mouse to element → presses mouse button → moves by offset → releases button</p>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q9: What is the purpose of the Collections library in the PracticeRobot framework?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Collections library provides keywords for list/dictionary operations:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Create List - Initialize empty or populated lists</li>
+                    <li>Append To List - Add items to lists</li>
+                    <li>Log List - Display list contents in report</li>
+                    <li>Get List Length - Count items in list</li>
+                    <li>Get From List - Retrieve specific items</li>
+                </ul>
+                <p><strong>Used in Get Sub Unit Dropdown Values:</strong></p>
+                <div class="code-block">@{dropdown_values}=    Create List
+FOR ${el} IN @{elements}
+    ${text}=    Get Text    ${el}
+    Append To List    @{dropdown_values}    ${text}
+END
+Log List    ${dropdown_values}</div>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q10: How would you handle a dynamic element XPath in Robot Framework?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Solution:</strong> Use parameterized keywords with arguments to build dynamic XPaths.</p>
+                <div class="code-block">Get Gender Locator
+    [Arguments]    ${gender}
+    ${locator}=    Set Variable    xpath=//label[normalize-space()='${gender}']
+    RETURN    ${locator}
+
+# Usage:
+${female_xpath}=    Get Gender Locator    Female
+${male_xpath}=    Get Gender Locator    Male
+Click Element    ${female_xpath}</div>
+                <p><strong>Benefits:</strong> Reduces duplicate code, makes tests more maintainable, easy to update locators</p>
+            </div>
+        </div>
+
+        <!-- Advanced Questions -->
+        <div class="section">
+            <h3>Advanced Level Questions <span class="difficulty hard">HARD</span></h3>
+
+            <div class="question">
+                <div class="question-title">Q11: Describe the test execution flow in MultipleCredentials.robot and how it achieves data-driven testing.</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Execution flow:</strong></p>
+                <ol style="margin-left: 20px; margin-top: 10px;">
+                    <li>Suite Setup executes: Initialize Test Data And Open Browser
+                        <ul><li>ExcelReader.py reads demo.xlsx Sheet1</li>
+                        <li>Test data stored in suite variable ${TEST_DATA}</li></ul>
+                    </li>
+                    <li>FOR loop begins: Iterates through each row in Excel
+                        <ul><li>Extracts: ${username}, ${password}, ${expected_result}</li></ul>
+                    </li>
+                    <li>For each iteration:
+                        <ul><li>Clears old username/password fields</li>
+                        <li>Inputs new credentials</li>
+                        <li>Clicks login button</li>
+                        <li>Conditionally verifies success or failure</li>
+                        <li>Captures screenshots</li></ul>
+                    </li>
+                    <li>Suite Teardown: Close Browser</li>
+                </ol>
+                <p><strong>Key advantages:</strong> Single test case validates multiple scenarios, no code duplication, easy to add/remove test data</p>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q12: How do you calculate and perform precise drag operations for video slider in VideoDrag test?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Drag Slider To Minutes keyword process:</strong></p>
+                <ol style="margin-left: 20px; margin-top: 10px;">
+                    <li>Get slider width using: Get Element Size</li>
+                    <li>Calculate target offset in pixels:
+                        <div class="code-block">offset = (target_minutes / total_minutes) * slider_width</div>
+                    </li>
+                    <li>Convert float to integer for pixel accuracy:
+                        <div class="code-block">${offset}=    Evaluate    int((${target_minutes}/${total_minutes}) * ${width})</div>
+                    </li>
+                    <li>Execute drag with calculated offset:
+                        <div class="code-block">Drag And Drop By Offset    ${slider}    ${offset}    0</div>
+                    </li>
+                    <li>Validate timestamp changed correctly</li>
+                </ol>
+                <p><strong>Example:</strong> For 13-minute video, to go to 2:13 = (2.13 / 13) * width = ~16.4% of slider width</p>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q13: What are the best practices for XPath selectors and why should we avoid brittle XPaths?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Brittle XPath Example (BAD):</strong></p>
+                <div class="code-block">xpath=/html/body/div[1]/div[2]/div[3]/button[1]
+# Breaks if page structure changes even slightly</div>
+
+                <p><strong>Robust XPath Example (GOOD):</strong></p>
+                <div class="code-block">xpath=//button[@id='loginBtn']
+xpath=//label[normalize-space()='Sub Unit']
+xpath=//button[text()='Save']/ancestor::form</div>
+
+                <p><strong>Best practices:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Use unique attributes (id, name, data-* attributes)</li>
+                    <li>Use normalize-space() for text matching with whitespace</li>
+                    <li>Use /ancestor:: to find parent elements</li>
+                    <li>Use /following-sibling:: for adjacent elements</li>
+                    <li>Avoid hardcoded index numbers [1], [2]</li>
+                    <li>Prefer CSS selectors when possible (shorter, faster)</li>
+                    <li>Use contains() for partial matches: xpath=//*[contains(@class, 'button')]</li>
+                </ul>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q14: How would you integrate Robot Framework tests with CI/CD pipelines?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Integration steps:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Install Robot Framework in CI environment (pip install robotframework)</li>
+                    <li>Execute tests from command line:
+                        <div class="code-block">robot --outputdir results tests/</div>
+                    </li>
+                    <li>Parallel execution with pabot:
+                        <div class="code-block">pabot --processes 4 --outputdir results tests/</div>
+                    </li>
+                    <li>Generate Allure reports:
+                        <div class="code-block">robot --listener allure_robotframework tests/</div>
+                    </li>
+                    <li>Jenkins/GitLab CI pipeline example:
+                        <div class="code-block">stage('Test') {
+    steps {
+        sh 'robot --outputdir results tests/'
+    }
+}</div>
+                    </li>
+                    <li>Publish reports and set build status based on test results</li>
+                    <li>Archive test artifacts (logs, screenshots)</li>
+                </ul>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q15: Explain how to handle dynamic waits vs static waits. Why is dynamic waiting better?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Static Wait (BAD - Brittle):</strong></p>
+                <div class="code-block">Sleep    5s
+# Always waits 5 seconds regardless of element state
+# Makes tests slow and flaky</div>
+
+                <p><strong>Dynamic Wait (GOOD - Robust):</strong></p>
+                <div class="code-block">Wait Until Element Is Visible    ${element}    10s
+Wait Until Element Is Enabled    ${button}    15s
+Wait Until Page Contains Element    xpath=//h6[text()='Dashboard']    30s</div>
+
+                <p><strong>Why dynamic waiting is better:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Continues immediately when element is ready (fast on fast systems)</li>
+                    <li>Waits up to timeout on slow systems (reliable)</li>
+                    <li>No arbitrary delays, test runs at network speed</li>
+                    <li>Reduces flakiness caused by timing assumptions</li>
+                    <li>Easier to debug - fails when element never appears vs system slowness</li>
+                </ul>
+                <p><strong>Use Sleep only for:</strong> Animations, processing delays, or when element state changes unpredictably</p>
+            </div>
+        </div>
+
+        <!-- Scenario-based Questions -->
+        <div class="section">
+            <h3>Scenario-Based Interview Questions</h3>
+
+            <div class="question">
+                <div class="question-title">Q16: You have a test that fails intermittently on the CI environment but passes locally. How would you debug this?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Debugging approach:</strong></p>
+                <ol style="margin-left: 20px; margin-top: 10px;">
+                    <li>Increase logging:
+                        <ul><li>Add Log To Console statements</li>
+                        <li>Capture screenshots before and after risky actions</li></ul>
+                    </li>
+                    <li>Replace hardcoded sleeps with dynamic waits:
+                        <ul><li>Wait Until Element Is Visible instead of Sleep</li></ul>
+                    </li>
+                    <li>Check for timing issues:
+                        <ul><li>Increase timeout values for slow CI servers</li>
+                        <li>Add extra waits for AJAX/async operations</li></ul>
+                    </li>
+                    <li>Verify environment setup:
+                        <ul><li>Browser versions match local and CI</li>
+                        <li>WebDriver versions are compatible</li>
+                        <li>Network connectivity and firewall rules</li></ul>
+                    </li>
+                    <li>Check for resource contention:
+                        <ul><li>Run tests serially instead of parallel</li>
+                        <li>Ensure sufficient memory/CPU</li></ul>
+                    </li>
+                    <li>Review CI logs and screenshots:
+                        <ul><li>Check HTML logs from Robot Framework</li>
+                        <li>Review captured screenshots for clues</li></ul>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q17: A new developer needs to add a test for a new login flow. What are the key considerations?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Considerations:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Study existing test structure (loginTests.robot, MultipleCredentials.robot)</li>
+                    <li>Identify reusable keywords:
+                        <ul><li>Use Open Browser To Application for setup</li>
+                        <li>Use existing Login To Application or create new variant</li></ul>
+                    </li>
+                    <li>Define test data:
+                        <ul><li>Use Excel for data-driven approach if multiple scenarios</li>
+                        <li>Store credentials in Variables.robot</li></ul>
+                    </li>
+                    <li>Create stable locators:
+                        <ul><li>Use unique IDs or data-* attributes</li>
+                        <li>Avoid brittle XPath selectors</li></ul>
+                    </li>
+                    <li>Use appropriate waits:
+                        <ul><li>Wait for elements before interaction</li>
+                        <li>No hardcoded Sleep statements</li></ul>
+                    </li>
+                    <li>Add assertions:
+                        <ul><li>Verify success conditions (dashboard visible)</li>
+                        <li>Verify failure conditions (error message)</li></ul>
+                    </li>
+                    <li>Capture screenshots:
+                        <ul><li>Key states (login page, dashboard, error)</li>
+                        <li>Helps in debugging failures</li></ul>
+                    </li>
+                    <li>Follow naming conventions:
+                        <ul><li>Test names describe what is being tested</li>
+                        <li>Keyword names follow camelCase or space-separated</li></ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="question">
+                <div class="question-title">Q18: How would you make the PracticeRobot framework more maintainable and scalable?</div>
+            </div>
+
+            <div class="answer">
+                <div class="answer-title">Answer:</div>
+                <p><strong>Improvements:</strong></p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Centralize locators in Page Object Model (POM):
+                        <ul><li>Create separate resource files for each page (LoginPage.robot, EmployeePagerobot)</li>
+                        <li>Define all locators in Variables section</li>
+                        <li>Update one place when UI changes</li></ul>
+                    </li>
+                    <li>Create generic, reusable keywords:
+                        <ul><li>InputText, ClickElement with parameterized locators</li>
+                        <li>WaitAndClick, SelectFromDropdown with flexible parameters</li></ul>
+                    </li>
+                    <li>Environment-based configuration:
+                        <ul><li>Store URLs, credentials in separate config files</li>
+                        <li>Support multiple environments (dev, staging, prod)</li></ul>
+                    </li>
+                    <li>Implement parallel execution:
+                        <ul><li>Use pabot for running tests in parallel</li>
+                        <li>Reduces total execution time</li></ul>
+                    </li>
+                    <li>Add continuous monitoring:
+                        <ul><li>Integrate with CI/CD pipelines</li>
+                        <li>Send notifications on failures</li></ul>
+                    </li>
+                    <li>Logging and debugging:
+                        <ul><li>Structured logging for quick troubleshooting</li>
+                        <li>Automatic screenshot capture on failures</li></ul>
+                    </li>
+                    <li>Version control best practices:
+                        <ul><li>Meaningful commit messages</li>
+                        <li>Document changes in README</li></ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>PracticeRobot Framework - Commands Reference, Terminal Commands & Interview Guide</p>
+            <p>Complete Guide for Test Automation Professionals - All Topics Covered</p>
+            <p>Generated on: May 1, 2026</p>
+        </div>
+    </div>
+</body>
+</html>

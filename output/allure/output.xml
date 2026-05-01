@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-03-02T15:52:14.025481" rpa="false" schemaversion="5">
+<suite id="s1" name="loginTests" source="C:\Tasks\PracticeRobot\tests\loginTests.robot">
+<test id="s1-t1" name="Login To Application Test" line="8">
+<kw name="Login To Application" owner="Login">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-02T15:52:14.215802" level="INFO">Opening browser 'Chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-02T15:52:14.215612" elapsed="13.661716"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${text}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-02T15:52:27.878992" elapsed="8.768972"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-02T15:52:36.653053" level="INFO">Page title is 'OrangeHRM'.</msg>
+<arg>OrangeHRM</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-03-02T15:52:36.648326" elapsed="0.004868"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-03-02T15:52:36.796887" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="login_page.png"&gt;&lt;img src="login_page.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${OUTPUT_DIR}${/}login_page.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-03-02T15:52:36.654074" elapsed="0.142930"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>OutputDirectory: ${OUTPUT_DIR}${/}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-02T15:52:36.797919" elapsed="0.000555"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-02T15:52:36.798948" level="INFO">Typing text 'Admin' into text field 'xpath=//input[@name='username']'.</msg>
+<arg>${text}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T15:52:36.798711" elapsed="0.054937"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-02T15:52:36.855950" level="INFO">Typing text 'admin123' into text field 'xpath=//input[@placeholder='Password']'.</msg>
+<arg>${passwordText}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T15:52:36.855483" elapsed="0.056931"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-02T15:52:36.913507" level="INFO">Clicking button 'xpath=//button[@type='submit']'.</msg>
+<arg>${Login}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T15:52:36.913300" elapsed="0.055204"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<msg time="2026-03-02T15:53:14.274727" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-21.png"&gt;&lt;img src="selenium-screenshot-21.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-02T15:53:14.275036" level="FAIL">Element 'xpath=(//h6[normalize-space()='Dashboard'])[1]' did not appear in 30 seconds.</msg>
+<arg>xpath=(//h6[normalize-space()='Dashboard'])[1]</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="FAIL" start="2026-03-02T15:52:36.970016" elapsed="37.309024">Element 'xpath=(//h6[normalize-space()='Dashboard'])[1]' did not appear in 30 seconds.</status>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=(//h6[normalize-space()='Dashboard'])[1]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-03-02T15:53:14.280633" elapsed="0.000131"/>
+</kw>
+<status status="FAIL" start="2026-03-02T15:52:14.215135" elapsed="60.067428">Element 'xpath=(//h6[normalize-space()='Dashboard'])[1]' did not appear in 30 seconds.</status>
+</kw>
+<status status="FAIL" start="2026-03-02T15:52:14.213169" elapsed="60.070380">Element 'xpath=(//h6[normalize-space()='Dashboard'])[1]' did not appear in 30 seconds.</status>
+</test>
+<test id="s1-t2" name="Handling dropdowns and list" line="11">
+<kw name="dropdowns and lists" owner="Login">
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2026-03-02T15:53:14.289595" level="INFO">Selecting options from selection list 'Sub Unit' by label Engineering.</msg>
+<msg time="2026-03-02T15:53:14.371385" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-22.png"&gt;&lt;img src="selenium-screenshot-22.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-02T15:53:14.371681" level="FAIL">List with locator 'Sub Unit' not found.</msg>
+<arg>Sub Unit</arg>
+<arg>Engineering</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="FAIL" start="2026-03-02T15:53:14.289293" elapsed="0.093899">List with locator 'Sub Unit' not found.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-03-02T15:53:14.384562" elapsed="0.000052"/>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<arg>Sub Unit</arg>
+<arg>5</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="NOT RUN" start="2026-03-02T15:53:14.384735" elapsed="0.000028"/>
+</kw>
+<status status="FAIL" start="2026-03-02T15:53:14.289009" elapsed="0.095870">List with locator 'Sub Unit' not found.</status>
+</kw>
+<status status="FAIL" start="2026-03-02T15:53:14.288299" elapsed="0.097067">List with locator 'Sub Unit' not found.</status>
+</test>
+<status status="FAIL" start="2026-03-02T15:52:14.076329" elapsed="60.312822"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="loginTests" id="s1" pass="0" fail="2" skip="0">loginTests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

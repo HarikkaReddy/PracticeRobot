@@ -1,0 +1,17 @@
+--suite Tests.VideoDrag
+--rerunfailed output.xml
+--variable CALLER_ID:292071c588be4a7c9549da0e61abeaf7
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:1
+--variable PABOTISLASTEXECUTIONINPOOL:1
+--variable PABOTNUMBEROFPROCESSES:12
+--variable PABOTQUEUEINDEX:0
+--variable PABOTLASTLEVEL:Tests.VideoDrag
+--output output.xml
+--log NONE
+--report NONE
+--xunit NONE
+--outputdir .\pabot_results\0
+--consolecolors off
+--consolemarkers off
+tests/

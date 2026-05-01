@@ -1,0 +1,72 @@
+[INFO]    Initialized logging in .\pabot_results
+[INFO]    Robot Framework remote server at 127.0.0.1:8270 started.
+[DEBUG]   2026-05-01 20:09:37.876160 [PID:38732] [0] [ID:1] EXECUTING Tests.loginTests
+[DEBUG]   2026-05-01 20:09:37.877862 [PID:29496] [1] [ID:0] EXECUTING Tests.VideoDrag
+[DEBUG]   2026-05-01 20:09:42.970083 [PID:29496] [1] [ID:0] still running Tests.VideoDrag after 5.0s
+[DEBUG]   2026-05-01 20:09:42.970338 [PID:38732] [0] [ID:1] still running Tests.loginTests after 5.0s
+[DEBUG]   2026-05-01 20:09:53.218759 [PID:29496] [1] [ID:0] still running Tests.VideoDrag after 15.0s
+[DEBUG]   2026-05-01 20:09:53.237930 [PID:38732] [0] [ID:1] still running Tests.loginTests after 15.0s
+[DEBUG]   2026-05-01 20:10:08.541839 [PID:29496] [1] [ID:0] still running Tests.VideoDrag after 30.0s
+[DEBUG]   2026-05-01 20:10:08.563575 [PID:38732] [0] [ID:1] still running Tests.loginTests after 30.0s
+[INFO]    2026-05-01 20:10:26.261271 [PID:29496] [1] [ID:0] Execution failed in Tests.VideoDrag with 1 failing test(s)
+==============================================================================
+Tests
+==============================================================================
+Tests.VideoDrag
+==============================================================================
+Verify that the user can drag and drop element by offset :: This t... Text before drag:
+OutputDirectory: C:\Tasks\PracticeRobot\pabot_results\0\
+Width: 958
+Float Offset: 147.3846153846154
+Integer Offset: 147
+Width: 958
+Float Offset: 368.4615384615385
+Integer Offset: 368
+| FAIL |
+ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=147.0.7727.116); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff75baea8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff75baea950+14eb0]
+	chromedriver!(No symbol) [0x7ff75b85d4d6]
+	chromedriver!(No symbol) [0x7ff75b8b82a4]
+	chromedriver!(No symbol) [0x7ff75b8ab1c6]
+	chromedriver!(No symbol) [0x7ff75b8e002a]
+	chromedriver!(No symbol) [0x7ff75b8aaa46]
+	chromedriver!(No symbol) [0x7ff75b90483b]
+	chromedriver!(No symbol) [0x7ff75b8a90e8]
+	chromedriver!(No symbol) [0x7ff75b8a9fc3]
+	chromedriver!GetHandleVerifier [0x7ff75be00149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff75bdfa715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff75be1c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff75bb07cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff75bb1087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff75baf40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff75baf4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff75bad8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffaa69ae8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffaa7468d9c+2c]
+------------------------------------------------------------------------------
+Tests.VideoDrag                                                       | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Tasks\PracticeRobot\pabot_results\0\output.xml
+[DEBUG]   2026-05-01 20:10:29.003590 [PID:38732] [0] [ID:1] still running Tests.loginTests after 50.0s
+[DEBUG]   2026-05-01 20:10:54.185622 [PID:38732] [0] [ID:1] still running Tests.loginTests after 75.0s
+[DEBUG]   2026-05-01 20:11:24.481091 [PID:38732] [0] [ID:1] still running Tests.loginTests after 105.0s
+[INFO]    2026-05-01 20:11:39.108954 [PID:38732] [0] [ID:1] PASSED Tests.loginTests in 121.2 seconds
+[INFO]    2 tests, 1 passed, 1 failed, 0 skipped.
+[INFO]    ===================================================
+[INFO]    Output:  C:\Tasks\PracticeRobot\rerun.xml
+[INFO]    Log:     C:\Tasks\PracticeRobot\log.html
+[INFO]    Report:  C:\Tasks\PracticeRobot\report.html
+[DEBUG]   Finalizing Pabot execution...
+[DEBUG]   Stopping PabotLib process
+[INFO]    Robot Framework remote server at 127.0.0.1:8270 stopped.
+[DEBUG]   PabotLib process stopped
+[INFO]    Total testing: 2 minutes 49.60 seconds
+[INFO]    Elapsed time:  2 minutes 8.9 seconds
+[DEBUG]   Logs flushed successfully.

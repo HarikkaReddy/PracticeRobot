@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PracticeRobot Test Cases Summary</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+        }
+        h3 {
+            color: #7f8c8d;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #ecf0f1;
+        }
+        .section {
+            page-break-inside: avoid;
+            margin-bottom: 40px;
+        }
+        .feature-list {
+            list-style-position: inside;
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        .feature-list li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+        .meta-info {
+            background-color: #ecf0f1;
+            padding: 12px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        .test-case-name {
+            font-weight: 600;
+            color: #2980b9;
+        }
+        .library-badge {
+            display: inline-block;
+            background-color: #e74c3c;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 3px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+            font-size: 12px;
+        }
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 12px;
+            border-top: 1px solid #ecf0f1;
+            padding-top: 20px;
+        }
+        @media print {
+            body {
+                padding: 0;
+                background-color: white;
+            }
+            .container {
+                box-shadow: none;
+                padding: 0;
+            }
+            h2 {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PracticeRobot Automation Test Cases Summary</h1>
+        
+        <!-- loginTests.robot Section -->
+        <div class="section">
+            <h2>1. loginTests.robot</h2>
+            
+            <h3>Libraries & Resources:</h3>
+            <div>
+                <span class="library-badge">SeleniumLibrary</span>
+                <span class="library-badge">Login.robot</span>
+            </div>
+            <ul class="feature-list">
+                <li><strong>Test Setup:</strong> Open Browser To Application</li>
+                <li><strong>Test Teardown:</strong> Close Browser</li>
+            </ul>
+
+            <h3>Test Cases:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Test Case</th>
+                        <th>Purpose</th>
+                        <th>Features Validated</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="test-case-name">Login To Application Test</span></td>
+                        <td>Verify successful login to OrangeHRM application</td>
+                        <td>User authentication, login functionality, page navigation</td>
+                    </tr>
+                    <tr>
+                        <td><span class="test-case-name">Adding Employee</span></td>
+                        <td>Verify employee creation functionality</td>
+                        <td>Employee record creation, form submission, success confirmation</td>
+                    </tr>
+                    <tr>
+                        <td><span class="test-case-name">Gender Selection</span></td>
+                        <td>Verify gender selection in employee details</td>
+                        <td>Radio button selection, form interaction, personal details</td>
+                    </tr>
+                    <tr>
+                        <td><span class="test-case-name">Handling Dropdowns And List</span></td>
+                        <td>Verify dropdown and list selection functionality</td>
+                        <td>Dropdown interaction, sub-unit selection, element collection</td>
+                    </tr>
+                    <tr>
+                        <td><span class="test-case-name">Close Browser And Copy Files</span></td>
+                        <td>Verify file handling after test execution</td>
+                        <td>File copying, allure report generation</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- MultipleCredentials.robot Section -->
+        <div class="section">
+            <h2>2. MultipleCredentials.robot</h2>
+            
+            <h3>Libraries & Resources:</h3>
+            <div>
+                <span class="library-badge">SeleniumLibrary</span>
+                <span class="library-badge">ExcelLibrary</span>
+                <span class="library-badge">ExcelReader.py</span>
+            </div>
+            <div class="meta-info">
+                <strong>Suite Setup:</strong> Initialize Test Data And Open Browser<br>
+                <strong>Suite Teardown:</strong> Close Browser<br>
+                <strong>Data Source:</strong> demo.xlsx (Sheet1)
+            </div>
+
+            <h3>Test Cases:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Test Case</th>
+                        <th>Purpose</th>
+                        <th>Features Validated</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="test-case-name">Login With Excel Data</span></td>
+                        <td>Verify login functionality with multiple user credentials from Excel file</td>
+                        <td>Multi-user login, data-driven testing, success/failure validation</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Key Features:</h3>
+            <ul class="feature-list">
+                <li>Uses FOR loop to iterate through test data from Excel file</li>
+                <li>Tests both successful and failed login scenarios with different credentials</li>
+                <li>Tags: regression, multiuser, orangehrm</li>
+            </ul>
+        </div>
+
+        <!-- VideoDrag.robot Section -->
+        <div class="section">
+            <h2>3. VideoDrag.robot</h2>
+            
+            <h3>Libraries & Resources:</h3>
+            <div>
+                <span class="library-badge">SeleniumLibrary</span>
+                <span class="library-badge">VideoKeywords.robot</span>
+                <span class="library-badge">Variables.robot</span>
+            </div>
+            <div class="meta-info">
+                <strong>Suite Setup:</strong> Open the Browser with URL<br>
+                <strong>Suite Teardown:</strong> Close Browser<br>
+                <strong>Test URL:</strong> https://www.youtube.com/watch?v=4_m3HsaNwOE
+            </div>
+
+            <h3>Test Cases:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Test Case</th>
+                        <th>Purpose</th>
+                        <th>Features Validated</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="test-case-name">Verify that the user can drag and drop element by offset</span></td>
+                        <td>Verify video player drag and drop functionality</td>
+                        <td>Video progress bar drag/drop, slider manipulation, video playback controls</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Key Features:</h3>
+            <ul class="feature-list">
+                <li>Tests static offset-based dragging (-200, -100, +50, +100 px)</li>
+                <li>Tests dynamic slider dragging to specific minutes (2:13, 3:13 out of 13 minutes)</li>
+                <li>Validates video title and player state before/after interactions</li>
+                <li>Captures screenshots at different drag positions</li>
+                <li>Comprehensive video player interaction testing</li>
+            </ul>
+        </div>
+
+        <!-- Libraries Summary Section -->
+        <div class="section">
+            <h2>Libraries & Tools Summary</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Library/Tool</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>SeleniumLibrary</strong></td>
+                        <td>Core web automation, element interaction, browser control</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ExcelLibrary</strong></td>
+                        <td>Excel file reading for data-driven tests</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Collections</strong></td>
+                        <td>List/dictionary manipulation</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Process</strong></td>
+                        <td>Running external processes (Python scripts)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ExcelReader.py</strong></td>
+                        <td>Custom Python module for reading Excel test data</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Common Keywords Section -->
+        <div class="section">
+            <h2>Common Keywords Across Tests</h2>
+            <ul class="feature-list">
+                <li><strong>Browser Operations:</strong> Open Browser, Open the Browser with URL, Close Browser</li>
+                <li><strong>Authentication:</strong> Login To Application, Login With Multiple Credentials</li>
+                <li><strong>Wait Conditions:</strong> Wait Until Element Is Visible, Wait Until Page Contains Element</li>
+                <li><strong>User Interactions:</strong> Click Element, Input Text, Drag And Drop By Offset</li>
+                <li><strong>Employee Management:</strong> Add Employee, Select Gender Radiobutton</li>
+                <li><strong>Reporting:</strong> Capture Page Screenshot, Copy Allure Files, Log List</li>
+                <li><strong>Video Interactions:</strong> Load And Play Youtube Video, Drag Slider To Minutes</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>PracticeRobot Test Automation Framework Summary</p>
+            <p>Generated on: May 1, 2026</p>
+        </div>
+    </div>
+</body>
+</html>

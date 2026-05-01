@@ -1,0 +1,17 @@
+==============================================================================
+Tests
+==============================================================================
+Tests.loginTests
+==============================================================================
+Handling Dropdowns And List                                           OutputDirectory: C:\Tasks\PracticeRobot\pabot_results\1\
+Returning: Success
+Returning: xpath=//label[normalize-space()='Female']
+| PASS |
+------------------------------------------------------------------------------
+Tests.loginTests                                                      | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Tests                                                                 | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Output:  C:\Tasks\PracticeRobot\pabot_results\1\output.xml

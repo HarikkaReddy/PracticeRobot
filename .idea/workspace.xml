@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="34877487-b8fe-4245-a10d-64b1d341754e" name="Changes" comment="login code">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Login.robot" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Login.robot" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Variables.robot" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Variables.robot" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/167be239e4dbebf0.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/184cdf84adc67dac.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/1c9cfbbefbdbbac1.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/21684efaa5ff3f9e.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/21700474a6e42796.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/2233af90343beab3.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/23737ec4992cf802.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/2519a05cd5b3940f.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/2645d9ee9ac6d012.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/269ad6528c407e6b.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/286c094a5c634f61.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/2944218b87714dcb.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/2c86aeebc033a99.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/2cb475ff69ed61c.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/2e158d2ba0e7c2b8.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/312de3f2bd828d81.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/3350d4d2dd07219c.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/33d906758783f9d8.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/35ce1ab2bfd8c7db.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/3bffcb23025dbc31.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/3cd8ec4fbe3c92d6.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/3ce2d7452f2215a8.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/3d6f01677e9711d2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/3e8c06f68e69996c.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/430e5fac18b5e286.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/474edb23f8ed3016.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/48251d710e38d8e2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/4e3d642577f8b2b2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/52bb4a66d25a90c7.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/55b9420b772690fa.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/57f5c7efab189205.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/58b7c86bb63f8f28.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/5967266e2952ca12.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/5a1c9e475f2fbd78.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/617d7e2c3bfa7407.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/63498be7cc931ff4.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/63e702d8f6fe1f6e.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/65e9c8f3c3f2595a.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/6ab81994a2504a85.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/70650c4f9f240a6f.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/70b58e842fe45fd2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/72d55579081bb67.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/79ea80131ac376b4.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/7b6eb6abcdd2a7ba.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/804e016a1398633b.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/81b9d9126b61f2fb.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/83371ea56f7cf3c1.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/835428bb4274aab.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/85328bad253cb29f.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/8605808416ebed16.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/8d64cb8cad0e8a43.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/8d9396c16f749f15.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/8fadc10ad6e73234.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/91f6d470d359cf60.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/933064e1f59751c6.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/960a260fb385eb65.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/96b3d69d89631459.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/9a161efd6e65986d.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/9bdcb58742e008e9.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/a1879360583c416d.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/a1eb6dd5e4c17de9.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/a29fe617f2599798.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/a715ee45d7e0cc7b.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/a77839c91eade354.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/a8d65272edddcb08.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/aa4cc6b703eb6125.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/aa5a7bc6fccda9dc.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/aad8c33be268631d.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/ac49254b754341a1.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/ad38c30f679063ad.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/afa94f4817be25f4.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/afb01a5d44470679.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/b0fc44d87f2fd926.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/b22cbc59449572ad.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/b400f51ac6ded6bd.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/b7f7f5882b18d0f0.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/b841be1a8dc94500.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/b8c014299901cca5.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/bc2653448b8f07ae.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/be795145e7d13847.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/bfdc64ef09f94edb.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/c36e5fb8c3f0a7a4.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/c48deadcd4955514.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/c49120b4131d4c6e.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/c57cbf69050391d6.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/c72146b14ee17063.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/c79077f1c409c292.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/c7b6f20b73004dcd.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/c82fe519c80c0904.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/ca4e08dedbd50883.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/cbb8f052d8c0dbf6.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/ccc4a6e58e17eefc.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d086c28895e9c5b6.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d3c9c314110c8b35.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d5035cc9923b0852.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d59e4fa5f4dade44.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d62c8661bdf52851.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d6383ade16a8bb2a.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d6f136a1c8915f20.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d839409e5297b521.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/d86b17fc96780f6b.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/da276d4aa85f636f.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/dae3f3a552c727ca.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/dbba0aff5ffe4d88.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/dc06550bb5acbad9.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/dc21729944687eaa.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/ddae180060f9fde0.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/e035f53b9b92602b.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/e7dee74863feebe0.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/e893b039f1505f06.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/eacadc6878eb18d7.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/eb835c8a1f8a04f.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/ec834ae2005e5718.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/ed7c942df82d20d0.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/efdd909465308ebd.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/f0a5a7a0d8071fdb.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/f12db6897a50b559.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/fd51da75b0c53adf.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/fefb2bf9267eb01e.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/login_page.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/login_page.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/personalDetails_page.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/personalDetails_page.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-1.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-10.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-10.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-11.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-11.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-12.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-12.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-13.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-13.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-14.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-14.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-15.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-15.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-16.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-16.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-17.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-17.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-2.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-2.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-3.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-3.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-4.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-4.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-5.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-5.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-6.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-6.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-7.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-7.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-8.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-8.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-9.png" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/attachments/selenium-screenshot-9.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/behaviors.csv" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/behaviors.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/behaviors.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/behaviors.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/packages.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/packages.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/suites.csv" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/suites.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/suites.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/suites.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/15f73d60f926818a.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/1a2124e56ad5ec36.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/29df483222e52f8d.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/2a2e527b331c70f1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/2f986de2d16cd630.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/369697f5f39bfcfe.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/3979649434316ae2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/43fa69dc513d2514.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/500f6bb6ad500dea.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/57369e5a73c0dc22.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/5f93fcdbcc88234a.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/64b5c1616bcc6287.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/69bf4e9aa3f8bcff.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/843568799aacb443.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/92669683c46d2058.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/a1bb8794166eed25.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/bb4287a5305b30fc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/c4080443eb264a72.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/test-cases/ef6acc771925e86e.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/data/timeline.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/data/timeline.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/export/influxDbData.txt" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/export/influxDbData.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/export/mail.html" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/export/mail.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/export/prometheusData.txt" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/export/prometheusData.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/history/duration-trend.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/history/duration-trend.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/history/history-trend.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/history/history-trend.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/history/history.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/history/history.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/history/retry-trend.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/history/retry-trend.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/plugin/behaviors/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/plugin/behaviors/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/plugin/packages/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/plugin/packages/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/plugin/screen-diff/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/plugin/screen-diff/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/plugin/screen-diff/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/plugin/screen-diff/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/behaviors.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/behaviors.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/duration-trend.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/duration-trend.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/duration.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/duration.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/history-trend.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/history-trend.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/retry-trend.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/retry-trend.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/severity.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/severity.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/status-chart.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/status-chart.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/suites.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/suites.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure-report/widgets/summary.json" beforeDir="false" afterPath="$PROJECT_DIR$/allure-report/widgets/summary.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/interactive_console_output.xml" beforeDir="false" afterPath="$PROJECT_DIR$/interactive_console_output.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/log.html" beforeDir="false" afterPath="$PROJECT_DIR$/log.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/login_page.png" beforeDir="false" afterPath="$PROJECT_DIR$/login_page.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/output.xml" beforeDir="false" afterPath="$PROJECT_DIR$/output.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/personalDetails_page.png" beforeDir="false" afterPath="$PROJECT_DIR$/personalDetails_page.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/report.html" beforeDir="false" afterPath="$PROJECT_DIR$/report.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/allure/log.html" beforeDir="false" afterPath="$PROJECT_DIR$/results/allure/log.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/allure/login_page.png" beforeDir="false" afterPath="$PROJECT_DIR$/results/allure/login_page.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/allure/output.xml" beforeDir="false" afterPath="$PROJECT_DIR$/results/allure/output.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/allure/personalDetails_page.png" beforeDir="false" afterPath="$PROJECT_DIR$/results/allure/personalDetails_page.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/allure/report.html" beforeDir="false" afterPath="$PROJECT_DIR$/results/allure/report.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/MultipleCredentials.robot" beforeDir="false" afterPath="$PROJECT_DIR$/tests/MultipleCredentials.robot" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/demo.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/tests/demo.xlsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/loginTests.robot" beforeDir="false" afterPath="$PROJECT_DIR$/tests/loginTests.robot" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Robot Feature File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;HarikkaReddy&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/HarikkaReddy/Robotframeworkautomation.git&quot;,
+    &quot;accountId&quot;: &quot;82367a24-cdea-490e-b364-7a24a92fa6e7&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/.venv/Lib/site-packages/SeleniumLibrary/__init__.pyi" root0="SKIP_INSPECTION" />
+    <setting file="file://$USER_HOME$/AppData/Local/Programs/Python/Python313/Lib/subprocess.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="QODANA_PROBLEMS_VIEW_TAB" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="396wtDZnS0ZZYdkS1qS7TD12aDZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "Robot.Close Browser And Copy Files.executor": "Debug",
+    "Robot.Copy Allure Files.executor": "Run",
+    "Robot.Copy allure files.executor": "Run",
+    "Robot.Demo.robot.executor": "Run",
+    "Robot.Gender Selection.executor": "Run",
+    "Robot.Handling Dropdowns And List.executor": "Run",
+    "Robot.Handling dropdowns and list.executor": "Run",
+    "Robot.InvalidLogin.executor": "Run",
+    "Robot.InvalidLogin.robot.executor": "Run",
+    "Robot.Login Data Driven From CSV.executor": "Run",
+    "Robot.Login Test.executor": "Run",
+    "Robot.Login To Application Test.executor": "Run",
+    "Robot.Login With Excel Data.executor": "Run",
+    "Robot.Login With Multiple Credentials (1).executor": "Run",
+    "Robot.Login With Multiple Credentials.executor": "Run",
+    "Robot.Login test.executor": "Run",
+    "Robot.Login2 Test.executor": "Run",
+    "Robot.MultipleCredentials.robot.executor": "Run",
+    "Robot.Valid Login (1).executor": "Debug",
+    "Robot.Valid Login.executor": "Debug",
+    "Robot.VideoDrag.robot.executor": "Run",
+    "Robot.loginTests.robot.executor": "Run",
+    "Robot.test.robot.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Tasks/PracticeRobot",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RunManager" selected="Robot.Handling Dropdowns And List">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PracticeRobot" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Handling Dropdowns And List" type="RobotRunConfiguration" factoryName="RobotRunConfiguration" temporary="true">
+      <module name="PracticeRobot" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="$PROJECT_DIR$/.venv/Scripts/python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="robot.run" />
+      <option name="PARAMETERS" value="--test &quot;PracticeRobot.tests.loginTests.Handling Dropdowns And List&quot; ." />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="true" />
+      <option name="MODULE_MODE" value="true" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Login With Excel Data" type="RobotRunConfiguration" factoryName="RobotRunConfiguration" temporary="true">
+      <module name="PracticeRobot" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="$PROJECT_DIR$/.venv/Scripts/python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="robot.run" />
+      <option name="PARAMETERS" value="--test &quot;PracticeRobot.tests.MultipleCredentials.Login With Excel Data&quot; ." />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="true" />
+      <option name="MODULE_MODE" value="true" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Login test" type="RobotRunConfiguration" factoryName="RobotRunConfiguration" temporary="true">
+      <module name="PracticeRobot" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="$PROJECT_DIR$/.venv/Scripts/python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="robot.run" />
+      <option name="PARAMETERS" value="--test &quot;PracticeRobot.tests.MultipleCredentials.Login test&quot; ." />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="true" />
+      <option name="MODULE_MODE" value="true" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="MultipleCredentials.robot" type="RobotRunConfiguration" factoryName="RobotRunConfiguration" temporary="true">
+      <module name="PracticeRobot" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="$PROJECT_DIR$/.venv/Scripts/python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="robot.run" />
+      <option name="PARAMETERS" value="--suite &quot;PracticeRobot.tests.MultipleCredentials&quot; ." />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="true" />
+      <option name="MODULE_MODE" value="true" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="VideoDrag.robot" type="RobotRunConfiguration" factoryName="RobotRunConfiguration" temporary="true">
+      <module name="PracticeRobot" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="$PROJECT_DIR$/.venv/Scripts/python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="robot.run" />
+      <option name="PARAMETERS" value="--suite &quot;PracticeRobot.tests.VideoDrag&quot; ." />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="true" />
+      <option name="MODULE_MODE" value="true" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Robot.Handling Dropdowns And List" />
+        <item itemvalue="Robot.Login With Excel Data" />
+        <item itemvalue="Robot.VideoDrag.robot" />
+        <item itemvalue="Robot.MultipleCredentials.robot" />
+        <item itemvalue="Robot.Login test" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-dfff61a61320-9cdd278e9d02-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-251.25410.159" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="34877487-b8fe-4245-a10d-64b1d341754e" name="Changes" comment="" />
+      <created>1770030040336</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770030040336</updated>
+    </task>
+    <task id="LOCAL-00001" summary="login code">
+      <option name="closed" value="true" />
+      <created>1770360890532</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1770360890532</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="login code" />
+    <option name="LAST_COMMIT_MESSAGE" value="login code" />
+  </component>
+  <component name="XDebuggerManager">
+    <watches-manager>
+      <configuration name="RobotRunConfiguration">
+        <watch expression="destination_dir" />
+      </configuration>
+    </watches-manager>
+  </component>
+</project>

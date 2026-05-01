@@ -1,0 +1,45 @@
+==============================================================================
+Tests
+==============================================================================
+Tests.VideoDrag
+==============================================================================
+Verify that the user can drag and drop element by offset :: This t... Text before drag:
+OutputDirectory: C:\Tasks\PracticeRobot\pabot_results\0\
+Width: 958
+Float Offset: 147.3846153846154
+Integer Offset: 147
+Width: 958
+Float Offset: 368.4615384615385
+Integer Offset: 368
+| FAIL |
+ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=147.0.7727.116); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff75baea8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff75baea950+14eb0]
+	chromedriver!(No symbol) [0x7ff75b85d4d6]
+	chromedriver!(No symbol) [0x7ff75b8b82a4]
+	chromedriver!(No symbol) [0x7ff75b8ab1c6]
+	chromedriver!(No symbol) [0x7ff75b8e002a]
+	chromedriver!(No symbol) [0x7ff75b8aaa46]
+	chromedriver!(No symbol) [0x7ff75b90483b]
+	chromedriver!(No symbol) [0x7ff75b8a90e8]
+	chromedriver!(No symbol) [0x7ff75b8a9fc3]
+	chromedriver!GetHandleVerifier [0x7ff75be00149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff75bdfa715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff75be1c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff75bb07cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff75bb1087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff75baf40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff75baf4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff75bad8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffaa69ae8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffaa7468d9c+2c]
+------------------------------------------------------------------------------
+Tests.VideoDrag                                                       | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Tasks\PracticeRobot\pabot_results\0\output.xml
