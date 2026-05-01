@@ -1,0 +1,6 @@
+datasources:06ba86237bc8bb748c485fd5506c17ef782e63dc
+commandlineoptions:986c7133faf7e176aff2c1c9bb2afda5f9471c62
+suitesfrom:no-suites-from-option
+file:cacd014b92f87f95b8cc638ba9c00f47a133a700
+--suite Tests.VideoDrag
+--suite Tests.loginTests

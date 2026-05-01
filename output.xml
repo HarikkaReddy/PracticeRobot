@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-05-01T20:18:37.619360" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Tasks\PracticeRobot\tests">
+<suite id="s1-s1" name="loginTests" source="C:\Tasks\PracticeRobot\tests\loginTests.robot">
+<test id="s1-s1-t1" name="Login To Application Test" line="8">
+<kw name="Open Browser To Application" owner="Login" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T20:18:41.097557" level="INFO">Opening browser 'Chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<msg time="2026-05-01T20:18:48.021508" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-05-01T20:18:41.095831" elapsed="6.926062">Execution terminated by signal</status>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${text}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-01T20:18:48.022624" elapsed="0.000143"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<arg>OrangeHRM</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="NOT RUN" start="2026-05-01T20:18:48.023127" elapsed="0.000069"/>
+</kw>
+<status status="FAIL" start="2026-05-01T20:18:41.091406" elapsed="6.932130">Execution terminated by signal</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T20:18:48.028203" elapsed="0.000506"/>
+</kw>
+<tag>admin</tag>
+<tag>login</tag>
+<tag>regression</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-05-01T20:18:41.079079" elapsed="6.953477">Setup failed:
+Execution terminated by signal</status>
+</test>
+<test id="s1-s1-t2" name="Adding Employee" line="12">
+<tag>addEmployee</tag>
+<tag>regression</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-05-01T20:18:48.051332" elapsed="0.004144">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-t3" name="Gender Selection" line="18">
+<tag>GenderSelection</tag>
+<tag>regression</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-05-01T20:18:48.064464" elapsed="0.001292">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-t4" name="Handling Dropdowns And List" line="25">
+<tag>DropdownValidation</tag>
+<tag>regression</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-05-01T20:18:48.076102" elapsed="0.001952">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-t5" name="Close Browser And Copy Files" line="34">
+<tag>admin</tag>
+<tag>regression</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-05-01T20:18:48.102249" elapsed="0.005948">Test execution stopped due to a fatal error.</status>
+</test>
+<status status="FAIL" start="2026-05-01T20:18:38.129133" elapsed="9.989418"/>
+</suite>
+<suite id="s1-s2" name="MultipleCredentials" source="C:\Tasks\PracticeRobot\tests\MultipleCredentials.robot">
+<test id="s1-s2-t1" name="Login With Excel Data" line="15">
+<doc>Login with multiple credentials from Excel file</doc>
+<tag>multiuser</tag>
+<tag>orangehrm</tag>
+<tag>regression</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-05-01T20:18:48.133807" elapsed="0.001754">Test execution stopped due to a fatal error.</status>
+</test>
+<status status="FAIL" start="2026-05-01T20:18:48.130016" elapsed="0.016288"/>
+</suite>
+<suite id="s1-s3" name="VideoDrag" source="C:\Tasks\PracticeRobot\tests\VideoDrag.robot">
+<test id="s1-s3-t1" name="Verify that the user can drag and drop element by offset" line="16">
+<doc>This test case verifies that a user can drag and drop an element by offset</doc>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<tag>youtube</tag>
+<status status="FAIL" start="2026-05-01T20:18:48.159592" elapsed="0.002762">Test execution stopped due to a fatal error.</status>
+</test>
+<status status="FAIL" start="2026-05-01T20:18:48.157062" elapsed="0.019264"/>
+</suite>
+<status status="FAIL" start="2026-05-01T20:18:37.627691" elapsed="10.552069"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="7" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat info="combined" combined="NOT robot:exit" pass="0" fail="1" skip="0">NOT robot:exit</stat>
+<stat pass="0" fail="1" skip="0">addEmployee</stat>
+<stat pass="0" fail="2" skip="0">admin</stat>
+<stat pass="0" fail="1" skip="0">DropdownValidation</stat>
+<stat pass="0" fail="1" skip="0">GenderSelection</stat>
+<stat pass="0" fail="1" skip="0">login</stat>
+<stat pass="0" fail="1" skip="0">multiuser</stat>
+<stat pass="0" fail="1" skip="0">orangehrm</stat>
+<stat pass="0" fail="6" skip="0">regression</stat>
+<stat pass="0" fail="4" skip="0">smoke</stat>
+<stat pass="0" fail="1" skip="0">youtube</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="7" skip="0">Tests</stat>
+<stat name="loginTests" id="s1-s1" pass="0" fail="5" skip="0">Tests.loginTests</stat>
+<stat name="MultipleCredentials" id="s1-s2" pass="0" fail="1" skip="0">Tests.MultipleCredentials</stat>
+<stat name="VideoDrag" id="s1-s3" pass="0" fail="1" skip="0">Tests.VideoDrag</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

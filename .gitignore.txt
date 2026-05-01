@@ -1,0 +1,4 @@
+allure-report/
+tests/oracleJdk-26/
+*.png
+*.mp4
